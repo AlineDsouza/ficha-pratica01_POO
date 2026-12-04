@@ -16,6 +16,10 @@ public class Circulo {
         return this.cor;
     }
 
+    public double getRaio() {
+        return raio;
+    }
+
     public void setCor(String cor) {
         this.cor = cor;
     }
